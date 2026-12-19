@@ -6,8 +6,18 @@ from pydantic import BaseModel, Field
 from retriever import retrieve
 
 load_dotenv()
+def get_key():
+    key = os.getenv("GROQ_API_KEY")
+    if key:
+        return key
+    try:
+        import streamlit as st
+        return st.secrets["GROQ_API_KEY"]
+    except Exception:
+        return None
+
 client = instructor.from_openai(
-    OpenAI(api_key=os.getenv("GROQ_API_KEY"), base_url="https://api.groq.com/openai/v1"),
+    OpenAI(api_key=get_key(), base_url="https://api.groq.com/openai/v1"),
     mode=instructor.Mode.JSON,
 )
 MODEL = "openai/gpt-oss-20b"
