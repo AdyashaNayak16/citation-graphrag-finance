@@ -1,5 +1,5 @@
 import streamlit as st
-st.write("Secret names:", list(st.secrets.keys()))
+
 @st.cache_resource
 def load_agent():
     from agent import run
