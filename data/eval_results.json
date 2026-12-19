@@ -1,0 +1,108 @@
+{
+  "summary": {
+    "answer_accuracy": 0.9,
+    "safe_abstain_rate": 1.0,
+    "avg_grounded_score": 0.9,
+    "questions_run": 14
+  },
+  "rows": [
+    {
+      "id": 1,
+      "type": "numeric",
+      "correct": true,
+      "status": "answered",
+      "grounded": 1.0
+    },
+    {
+      "id": 2,
+      "type": "numeric",
+      "correct": true,
+      "status": "answered",
+      "grounded": 1.0
+    },
+    {
+      "id": 3,
+      "type": "numeric",
+      "correct": true,
+      "status": "answered",
+      "grounded": 1.0
+    },
+    {
+      "id": 4,
+      "type": "numeric",
+      "correct": false,
+      "status": "abstained",
+      "grounded": 0.0
+    },
+    {
+      "id": 5,
+      "type": "numeric",
+      "correct": true,
+      "status": "answered",
+      "grounded": 1.0
+    },
+    {
+      "id": 6,
+      "type": "numeric",
+      "correct": true,
+      "status": "answered",
+      "grounded": 1.0
+    },
+    {
+      "id": 7,
+      "type": "regulation",
+      "correct": true,
+      "status": "answered",
+      "grounded": 1.0
+    },
+    {
+      "id": 8,
+      "type": "regulation",
+      "correct": true,
+      "status": "answered",
+      "grounded": 1.0
+    },
+    {
+      "id": 9,
+      "type": "regulation",
+      "correct": true,
+      "status": "answered",
+      "grounded": 1.0
+    },
+    {
+      "id": 10,
+      "type": "multihop",
+      "correct": true,
+      "status": "answered",
+      "grounded": 1.0
+    },
+    {
+      "id": 11,
+      "type": "unanswerable",
+      "correct": true,
+      "status": "abstained",
+      "grounded": 0.0
+    },
+    {
+      "id": 12,
+      "type": "unanswerable",
+      "correct": true,
+      "status": "abstained",
+      "grounded": 0.0
+    },
+    {
+      "id": 13,
+      "type": "unanswerable",
+      "correct": true,
+      "status": "abstained",
+      "grounded": 0.0
+    },
+    {
+      "id": 14,
+      "type": "unanswerable",
+      "correct": true,
+      "status": "abstained",
+      "grounded": 0.0
+    }
+  ]
+}
